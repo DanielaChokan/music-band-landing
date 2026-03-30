@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Грим та Грім</title>
+    <link rel="preload" as="image" href="images/background.png" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="header" id="top">
+      <div class="container header-inner">
+        <a class="logo" href="#top">G&G</a>
+        <nav class="nav">
+          <a href="#about">Про гурт</a>
+          <a href="#concerts">Концерти</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#contact">Контакти</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-overlay container">
+          <h1>Гурт «Грим та Грім»</h1>
+          <p class="hero-lead">
+            Справжній український рок, який гуркоче в серці.
+          </p>
+          <div class="hero-text">
+            <p>
+              «Грим та Грім» — це поєднання
+              <span class="hero-text-accent">потужних</span> гітарних рифів,
+              чесних текстів і вибухової енергії сцени. Ми граємо для тих, хто
+              цінує живий звук, свободу та силу музики.
+            </p>
+            <p>
+              <span class="hero-text-accent">Наші концерти</span> — це завжди
+              контакт з залом, драйв і емоції. Приєднуйся до нас на найближчих
+              виступах і відчуй цей саунд наживо!
+            </p>
+          </div>
+          <button
+            class="btn btn-primary open-popup"
+            data-subject="Квиток із головного екрану"
+          >
+            Замовити квиток
+          </button>
+        </div>
+      </section>
+
+      <section id="concerts" class="container section concerts">
+        <div class="table-wrap">
+          <h2>Найближчі концерти</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Місто / Заклад</th>
+                <th>К-сть місць</th>
+                <th>Дата і час</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Київ — Docker's G Pub</td>
+                <td>250</td>
+                <td>25.10.2025, 19:00</td>
+                <td>
+                  <button
+                    class="btn btn-sm open-popup"
+                    data-subject="Квиток: Київ 25.10.2025"
+                  >
+                    Замовити квиток
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Львів — !FESTrepublic</td>
+                <td>400</td>
+                <td>01.11.2025, 20:00</td>
+                <td>
+                  <button
+                    class="btn btn-sm open-popup"
+                    data-subject="Квиток: Львів 01.11.2025"
+                  >
+                    Замовити квиток
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Одеса — Зелений театр</td>
+                <td>700</td>
+                <td>09.11.2025, 19:30</td>
+                <td>
+                  <button
+                    class="btn btn-sm open-popup"
+                    data-subject="Квиток: Одеса 09.11.2025"
+                  >
+                    Замовити квиток
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Харків — ArtZavod</td>
+                <td>600</td>
+                <td>16.11.2025, 19:00</td>
+                <td>
+                  <button
+                    class="btn btn-sm open-popup"
+                    data-subject="Квиток: Харків 16.11.2025"
+                  >
+                    Замовити квиток
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="gallery" class="container section members">
+        <h2>Учасники гурту</h2>
+        <div class="cards">
+          <article class="card">
+            <img
+              src="images/member-maksym.jpg"
+              alt="Максим — гітарист"
+              width="360"
+              height="220"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Максим</h3>
+            <p>Гітара</p>
+          </article>
+          <article class="card">
+            <img
+              src="images/member-olena.png"
+              alt="Олена — вокалістка"
+              width="360"
+              height="220"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Олена</h3>
+            <p>Вокал</p>
+          </article>
+          <article class="card">
+            <img
+              src="images/member-taras.jpg"
+              alt="Тарас — барабанщик"
+              width="360"
+              height="220"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Тарас</h3>
+            <p>Барабани</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container about-grid">
+          <div class="about-content">
+            <h2>Наша історія</h2>
+            <div class="about-photo">
+              <img
+                src="images/our-history-block.jpg"
+                alt="Концертне фото гурту"
+                width="640"
+                height="360"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <p>
+              «Грим та Грім» народився з бажання створювати музику, яка
+              відчувається серцем. Ми почали свій шлях у маленькій студії в
+              центрі Києва, де кожен акорд, кожне слово було наповнене емоціями
+              та переживаннями. Це було місце, де народжувались наші перші
+              пісні, де ми вчились грати разом як єдиний організм.
+            </p>
+            <p>
+              За роки нашої діяльності ми виступили на десятках сцен, від
+              невеликих клубів до великих фестивалів. Наша музика — це поєднання
+              традиційного року з сучасними елементами, що робить її унікальною
+              та впізнаваною. Ми не боїмось експериментувати з звуком, додаючи
+              електронні елементи або народні інструменти.
+            </p>
+            <p>
+              Кожен наш виступ — це не просто концерт, а справжня подія, де ми
+              ділимося своєю енергією з глядачами та створюємо неповторну
+              атмосферу. Ми віримо, що музика має силу об'єднувати людей,
+              створювати спільноти та надихати на зміни.
+            </p>
+            <p>
+              Наш колектив складається з досвідчених музикантів, кожен з яких
+              привносить свій унікальний стиль та бачення. Максим створює
+              неймовірні гітарні рифи, Олена зачаровує своїм вокалом, а Тарас
+              тримає ритм, який змушує серця битися в унісон з музикою.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2>Зв'яжись з нами</h2>
+          <p class="contact-subtitle">
+            Хочеш замовити виступ або маєш питання? Пиши!
+          </p>
+
+          <div class="contact-grid">
+            <form id="contactForm" novalidate>
+              <div class="form-row-two">
+                <div class="field-group">
+                  <label for="name">Ім'я</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Введіть ім'я"
+                    required
+                  />
+                  <p class="field-error" id="nameError"></p>
+                </div>
+
+                <div class="field-group">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="name@example.com"
+                    required
+                  />
+                  <p class="field-error" id="emailError"></p>
+                </div>
+              </div>
+
+              <div class="field-group field-group-full">
+                <label for="message">Повідомлення</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Розкажи про свою ідею..."
+                  required
+                ></textarea>
+                <p class="field-error" id="messageError"></p>
+              </div>
+
+              <button type="submit" class="btn" id="submitBtn">
+                Відправити
+              </button>
+            </form>
+
+            <div class="map-card">
+              <h3>Наше місцезнаходження</h3>
+              <iframe
+                title="Карта Києва"
+                src="https://maps.google.com/maps?q=Kyiv&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                allowfullscreen
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© 2026 «Грим та Грім». Всі права захищені.</p>
+        <p>booking@lotoplay.ua · +38 (099) 123-45-67</p>
+        <p>
+          <a href="#">Instagram</a> ·
+          <a href="#">YouTube</a> ·
+          <a href="#">Facebook</a>
+        </p>
+      </div>
+    </footer>
+
+    <div class="popup" id="popup">
+      <div
+        class="popup-content"
+        role="dialog"
+      >
+        <button class="popup-close" id="popupClose">
+          ×
+        </button>
+        <h3 id="popupTitle">Запит прийнято</h3>
+        <p id="popupText">Ми зв'яжемося з вами найближчим часом.</p>
+        <button class="btn btn-primary" id="popupOk">Добре</button>
+      </div>
+    </div>
+  </body>
+</html>
